@@ -19,7 +19,7 @@
 //      reference equality of the inputs — identical inputs return the identical
 //      object, exactly what the store contract requires.
 import { useCallback, useMemo, useRef, useSyncExternalStore } from 'react';
-import type { DashboardState } from '@underload/dashboard';
+import type { DashboardState } from '@rightless/dashboards';
 import { useWorkbench } from './workbench';
 import type { Contribution } from './contract';
 

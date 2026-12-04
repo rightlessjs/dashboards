@@ -5,7 +5,7 @@
 // the stylesheet does the rest. `theme.palettes` is a SERVICE because the
 // colours are static capability data (a consumer may render its own surfaces
 // from them), not observable state.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     PANEL_SLOT,
     PLUGIN_IDS,

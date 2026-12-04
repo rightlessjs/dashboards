@@ -11,7 +11,7 @@
 //
 // Registering a ninth capability adds a panel with no edit to this file, which
 // is the property the shell test pins down.
-import type { Dashboard } from '@underload/dashboard';
+import type { Dashboard } from '@rightless/dashboards';
 import {
     LAYOUT_BRAND_SERVICE,
     LAYOUT_REGIONS_SERVICE,

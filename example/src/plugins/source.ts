@@ -23,7 +23,7 @@
 //
 // No network, no harness import, no eval, no innerHTML: the reply is built from
 // fixture strings plus the operator's own text and rendered as React text.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     PLUGIN_IDS,
     SOURCE_API_SERVICE,

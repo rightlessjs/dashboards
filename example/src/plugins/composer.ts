@@ -8,7 +8,7 @@
 // on BOTH the session rail and the transport, declares `requires`, and reaches
 // them through their service facades. It never touches the instance, and it
 // never renders — the deck it registers is just a contribution.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     COMPOSER_CANCEL_COMMAND,
     COMPOSER_DRAFTS_STATE,

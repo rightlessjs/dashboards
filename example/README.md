@@ -1,6 +1,6 @@
 # Underload Workstation — example
 
-A separately styled, harness-**inspired** demo of `@underload/dashboard`. It is
+A separately styled, harness-**inspired** demo of `@rightless/dashboards`. It is
 not a shipped part of the package: `package.json` publishes
 `files: ["src", …test negations]` — the editable source that every export condition
 (`types` and `default`) resolves to — and no build output at all, so this directory
@@ -35,7 +35,7 @@ fixed.
 
 `npm run typecheck` from the package root also covers this program
 (`tsc --noEmit -p example/tsconfig.json`), and it resolves
-`@underload/dashboard` through `paths` to `../src/dashboard.ts` — the same module the
+`@rightless/dashboards` through `paths` to `../src/dashboard.ts` — the same module the
 Vite alias in `vite-shared.ts` selects.
 
 **`DASHBOARD_ENTRY` scope:** it overrides the **Vite** alias only — i.e. what
@@ -88,7 +88,7 @@ any time afterwards):
 1. Repo **Settings** → **Pages** → **Build and deployment**.
 2. **Source**: `GitHub Actions`.
 3. Push to `main` (or run the workflow manually) and open the deployment URL,
-   currently `https://underloadjs.github.io/dashboard/`.
+   currently `https://rightlessjs.github.io/dashboards/`.
 
 The build passes `--base=/${{ github.event.repository.name }}/`, so asset URLs
 resolve under the project subpath. For a **custom domain**, set the domain in the

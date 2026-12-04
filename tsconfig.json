@@ -1,13 +1,13 @@
 {
     // Typecheck program for the LIBRARY side of the package (src/ + the scripts/
     // gate + the root config files). Self-contained (no `extends` outside the repo):
-    // this package is its own GitHub repo (git@github.com:underloadjs/dashboard),
+    // this package is its own GitHub repo (git@github.com:rightlessjs/dashboards),
     // so ../../../tsconfig.json is not present in a standalone checkout.
     // Options mirror the noobscript workspace root tsconfig, same approach as
     // packages/underload/bench and packages/underload/harness.
     //
     // The example app is a SEPARATE program (example/tsconfig.json) because it
-    // needs DOM/React app settings and the `@underload/dashboard` path alias;
+    // needs DOM/React app settings and the `@rightless/dashboards` path alias;
     // `npm run typecheck` runs both. The package publishes SOURCE (every export
     // condition resolves to `src/*.ts`), so there is no declaration-emit program at
     // all — `npm run build` is this typecheck and nothing else.

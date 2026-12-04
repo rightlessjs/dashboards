@@ -2,7 +2,7 @@
 // (vite.config.ts for dev/build, vitest.config.ts for tests).
 //
 // One source of truth is deliberate: dev, build, and test must resolve
-// '@underload/dashboard' and the deployment base path identically, otherwise a
+// '@rightless/dashboards' and the deployment base path identically, otherwise a
 // green test suite would not say anything about the deployed bundle.
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 // `__dirname` is unreliable inside a "type": "module" package.
 export const EXAMPLE_ROOT = path.dirname(fileURLToPath(import.meta.url));
 
-// Alias target for '@underload/dashboard'.
+// Alias target for '@rightless/dashboards'.
 //
 //   default          ../src/dashboard.ts  (library SOURCE — dev, CI, and tests)
 //   DASHBOARD_ENTRY  overrides the target: an absolute path (or a cwd-relative
@@ -23,7 +23,7 @@ export function exampleResolve(): { alias: Record<string, string> } {
     const override = process.env.DASHBOARD_ENTRY;
     return {
         alias: {
-            '@underload/dashboard': override
+            '@rightless/dashboards': override
                 ? path.resolve(EXAMPLE_ROOT, override)
                 : path.resolve(EXAMPLE_ROOT, '../src/dashboard.ts')
         }

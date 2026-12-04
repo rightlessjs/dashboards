@@ -8,7 +8,7 @@
 //
 // `openedAt` on a created session is a fixed label rather than a timestamp: the
 // example never reads wall-clock time, so every rendered string stays exact.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     PANEL_SLOT,
     PLUGIN_IDS,

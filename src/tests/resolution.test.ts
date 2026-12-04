@@ -1,4 +1,4 @@
-// Source-only resolution contract for @underload/dashboard (the package publishes
+// Source-only resolution contract for @rightless/dashboards (the package publishes
 // TypeScript SOURCE; there is no build output for a consumer to resolve).
 //
 // What this file pins (all deterministic, every value read from the real files):
@@ -15,7 +15,7 @@
 //   4. every condition resolves to that ONE source file (the map has exactly 2 code
 //      targets), the target really exists on disk, and no target names a build
 //      artifact (`.mjs`/`.cjs`/`.d.ts`/`dist/`);
-//   5. Vite's OWN resolver maps `@underload/dashboard` to `src/dashboard.ts` in dev
+//   5. Vite's OWN resolver maps `@rightless/dashboards` to `src/dashboard.ts` in dev
 //      mode for BOTH `{ ssr: true }` (the SSR/test chain) and `{ ssr: false }` (the
 //      client chain) and never to `dist/` — i.e. the manifest conditions, not a
 //      hand-written alias, are what make a workspace run build-free;
@@ -194,7 +194,7 @@ const SOURCE_ABSOLUTE = path.resolve(PACKAGE_ROOT, SOURCE_TARGET);
 // Scratch root policy (root AGENTS.md): throwaway work goes in a repository-root
 // `Temp/`, never the OS temp. Detection is the nearest ancestor carrying BOTH
 // `AGENTS.md` and `Temp/` — inside the noobscript workspace that is the workspace
-// root, not this package; a standalone `underloadjs/dashboard` checkout falls back to
+// root, not this package; a standalone `rightlessjs/dashboards` checkout falls back to
 // the package's own ignored `Temp/`. Pattern copied from the gate's
 // `findWorkspaceRoot` (../../scripts/check-package.ts), which this package mirrors
 // locally because it must stay self-contained, not import a monorepo helper.
@@ -213,10 +213,10 @@ const findWorkspaceRoot = (start: string): string | undefined => {
 const workspaceRoot = findWorkspaceRoot(PACKAGE_ROOT);
 const scratchRoot =
     workspaceRoot === undefined
-        ? path.join(PACKAGE_ROOT, 'Temp', 'underload-dashboard')
-        : path.join(workspaceRoot, 'Temp', 'underload-dashboard');
+        ? path.join(PACKAGE_ROOT, 'Temp', 'rightless-dashboards')
+        : path.join(workspaceRoot, 'Temp', 'rightless-dashboards');
 
-describe('@underload/dashboard source-first resolution', () => {
+describe('@rightless/dashboards source-first resolution', () => {
     it('resolves legacy main/module/types fields to the source entry', () => {
         // What a `moduleResolution: node10` consumer (and any bundler that ignores
         // `exports`) reads. They must name the SOURCE, exactly like every other
@@ -316,7 +316,7 @@ describe('@underload/dashboard source-first resolution', () => {
             const resolved: Record<string, { ssr: boolean; id: string }> = {};
 
             for (const ssr of [true, false]) {
-                const result = await server.pluginContainer.resolveId('@underload/dashboard', undefined, { ssr });
+                const result = await server.pluginContainer.resolveId('@rightless/dashboards', undefined, { ssr });
                 // An unresolved specifier is recorded as the literal 'undefined' so
                 // the exact comparison below fails loudly instead of skipping.
                 resolved[`ssr:${ssr}`] = { ssr, id: result ? toPosix(result.id) : 'undefined' };
@@ -356,12 +356,12 @@ describe('@underload/dashboard source-first resolution', () => {
 
             // Exact key set: one alias, no stale subpath entry left pointing at a
             // specifier the manifest does not publish.
-            expect(Object.keys(alias)).toEqual(['@underload/dashboard']);
+            expect(Object.keys(alias)).toEqual(['@rightless/dashboards']);
 
             // Same FILE as the `default` target (both sides absolute-resolved, so
             // a `../src` vs `src` spelling difference cannot hide a rename).
-            expect(path.resolve(alias['@underload/dashboard'])).toBe(SOURCE_ABSOLUTE);
-            expect(fs.existsSync(path.resolve(alias['@underload/dashboard']))).toBe(true);
+            expect(path.resolve(alias['@rightless/dashboards'])).toBe(SOURCE_ABSOLUTE);
+            expect(fs.existsSync(path.resolve(alias['@rightless/dashboards']))).toBe(true);
         } finally {
             if (previousEntry === undefined) delete process.env.DASHBOARD_ENTRY;
             else process.env.DASHBOARD_ENTRY = previousEntry;
@@ -380,8 +380,8 @@ describe('@underload/dashboard source-first resolution', () => {
         // Exact key set (no stale alias) and the exact declaration, then the file
         // identity proof: `paths` entries resolve relative to the tsconfig's own
         // directory, so they are compared against EXAMPLE_ROOT.
-        expect(Object.keys(paths)).toEqual(['@underload/dashboard']);
-        expect(paths['@underload/dashboard']).toEqual(['../src/dashboard.ts']);
-        expect(path.resolve(EXAMPLE_ROOT, paths['@underload/dashboard'][0])).toBe(SOURCE_ABSOLUTE);
+        expect(Object.keys(paths)).toEqual(['@rightless/dashboards']);
+        expect(paths['@rightless/dashboards']).toEqual(['../src/dashboard.ts']);
+        expect(path.resolve(EXAMPLE_ROOT, paths['@rightless/dashboards'][0])).toBe(SOURCE_ABSOLUTE);
     });
 });

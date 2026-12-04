@@ -1,7 +1,7 @@
 # Verifies the core, gates the published shape, builds the example site, then
 # publishes the example to GitHub Pages.
 #
-# This package is a STANDALONE repo (git@github.com:underloadjs/dashboard), so the
+# This package is a STANDALONE repo (git@github.com:rightlessjs/dashboards), so the
 # workflow installs from the public registry rather than from the monorepo, and it
 # installs with **Yarn 1 classic**, not npm:
 #
@@ -37,7 +37,7 @@
 # SOURCE (every export condition resolves to src/dashboard.ts), so there is no
 # root dist/ bundle and nothing else that could be the Pages artifact.
 #
-# The example imports '@underload/dashboard' from library SOURCE through the
+# The example imports '@rightless/dashboards' from library SOURCE through the
 # alias in example/vite-shared.ts, so Pages always demos the committed core with
 # no publish-and-bump dance.
 #

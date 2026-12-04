@@ -1,4 +1,4 @@
-# @underload/dashboard — Framework Specification
+# @rightless/dashboards — Framework Specification
 
 The normative description of the headless plugin core: what `dashboard()` guarantees, what a
 plugin may rely on, what a host may read, and where the framework deliberately stops.
@@ -611,7 +611,7 @@ harness UI (existing sessions / transcript / composer / tools / rails)
 adapter  ──  wire DTO  ⇄  dashboard state / services / commands / events
         │
         ▼
-@underload/dashboard  (no DOM, no wire types, no knowledge of the harness)
+@rightless/dashboards  (no DOM, no wire types, no knowledge of the harness)
 ```
 
 What an adapter is expected to do:

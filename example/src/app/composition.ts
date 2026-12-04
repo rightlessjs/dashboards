@@ -18,7 +18,7 @@
 // The `clock` option is the test seam. Browser runs use realClock (word chunks
 // arrive over time); tests pass a manual clock, so "streamed" output becomes a
 // deterministic, exactly-countable sequence instead of a waitFor().
-import { dashboard, type Dashboard, type DashboardPlugin } from '@underload/dashboard';
+import { dashboard, type Dashboard, type DashboardPlugin } from '@rightless/dashboards';
 import type { Clock } from '../support/clock';
 import { createComposerPlugin } from '../plugins/composer';
 import { createLayoutPlugin } from '../plugins/layout';

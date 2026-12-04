@@ -1,4 +1,4 @@
-// Source-only packaging proof for @underload/dashboard: does the PUBLISHED artifact
+// Source-only packaging proof for @rightless/dashboards: does the PUBLISHED artifact
 // work for real consumers, and does it contain ONLY the library source?
 //
 // WHY THIS EXISTS
@@ -48,8 +48,8 @@
 //     yarn vite-node scripts/check-package.ts --scratch <dir>
 //
 // Scratch lives in a repository-root `Temp/` (root AGENTS.md): inside the noobscript
-// workspace that is the workspace root (`<workspace>/Temp/underload-dashboard/`), and
-// in a standalone `underloadjs/dashboard` checkout it is the package's own ignored
+// workspace that is the workspace root (`<workspace>/Temp/rightless-dashboards/`), and
+// in a standalone `rightlessjs/dashboards` checkout it is the package's own ignored
 // `Temp/` — detection is the nearest ancestor carrying BOTH `AGENTS.md` and `Temp/`.
 // Child processes inherit TEMP/TMP/TMPDIR pointed there, so nothing falls back to the
 // OS temp directory.
@@ -76,7 +76,7 @@ import { fileURLToPath } from 'node:url';
 const require = createRequire(import.meta.url);
 
 const PACKAGE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const PACKAGE_NAME = '@underload/dashboard';
+const PACKAGE_NAME = '@rightless/dashboards';
 const MANIFEST_PATH = path.join(PACKAGE_ROOT, 'package.json');
 const SRC_DIR = path.join(PACKAGE_ROOT, 'src');
 
@@ -214,7 +214,7 @@ const resolveNpm = (): { command: string; args: string[]; options: { shell?: boo
 // carrying BOTH `AGENTS.md` and `Temp/` (inside the noobscript monorepo that is the
 // workspace root, not this package, which has a Temp/ but no AGENTS.md). A standalone
 // checkout of this package has no such ancestor, so its own `Temp/` is used —
-// `packages/underload/dashboard/.gitignore` ignores `Temp/` exactly for that case.
+// `packages/rightless/dashboards/.gitignore` ignores `Temp/` exactly for that case.
 // Same policy as the sibling harness (read-only precedent, not imported: this package
 // must stay self-contained), expressed locally to avoid a monorepo dependency.
 const findWorkspaceRoot = (start: string): string | undefined => {
@@ -233,7 +233,7 @@ const workspaceRoot = findWorkspaceRoot(PACKAGE_ROOT);
 const defaultScratchRoot =
     workspaceRoot === undefined
         ? path.join(PACKAGE_ROOT, 'Temp', 'package-types')
-        : path.join(workspaceRoot, 'Temp', 'underload-dashboard', 'package-types');
+        : path.join(workspaceRoot, 'Temp', 'rightless-dashboards', 'package-types');
 
 const npm = resolveNpm();
 
@@ -474,7 +474,7 @@ if (unexpectedSource.length > 0) fail(`src/ carries non-TypeScript entries: ${un
 // nothing even though the source tree looks right. This is also the evidence behind
 // the deep-import probe in §4: `./src/core/index.ts` really is installed (it is part
 // of the src/ list asserted above), so the ONLY thing that can block
-// `@underload/dashboard/src/core` in a consumer is the "exports" map.
+// `@rightless/dashboards/src/core` in a consumer is the "exports" map.
 for (const { target } of targets) {
     if (!packedPaths.includes(toPosix(path.normalize(target)))) fail(`export target ${target} is not in the tarball`);
 }

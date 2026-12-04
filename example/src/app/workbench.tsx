@@ -6,7 +6,7 @@
 // different styling target would provide its own context/shell and reuse the
 // same plugins.
 import { createContext, useContext, type ReactNode } from 'react';
-import type { Dashboard } from '@underload/dashboard';
+import type { Dashboard } from '@rightless/dashboards';
 
 const WorkbenchContext = createContext<Dashboard | null>(null);
 

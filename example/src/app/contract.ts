@@ -13,7 +13,7 @@
 // a one-line change that every consumer typechecks.
 //
 // The core contract itself (dashboard(), Dashboard, DashboardPlugin,
-// DashboardState) comes from '@underload/dashboard' and is imported wherever it
+// DashboardState) comes from '@rightless/dashboards' and is imported wherever it
 // is used; this file only adds the example's own vocabulary on top of it.
 import type { ComponentType } from 'react';
 

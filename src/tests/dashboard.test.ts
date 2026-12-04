@@ -1,4 +1,4 @@
-// Public entry boundary for @underload/dashboard.
+// Public entry boundary for @rightless/dashboards.
 //
 // Replaces the scaffold-era manifest test: the manifest is generated/maintained
 // by the build config and pinning its script and dependency strings here only
@@ -17,7 +17,7 @@ import * as entry from '../dashboard';
 import { DashboardError, dashboard } from '../dashboard';
 import type { DashboardErrorCode, DashboardErrorDetails } from '../dashboard';
 
-describe('@underload/dashboard public entry', () => {
+describe('@rightless/dashboards public entry', () => {
     it('owns exactly two runtime exports, no default', () => {
         // Type-only exports (Dashboard, DashboardPlugin, ...) vanish at runtime,
         // so the namespace is the complete reachable surface. A leaked internal

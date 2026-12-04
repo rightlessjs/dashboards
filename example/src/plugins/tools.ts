@@ -9,7 +9,7 @@
 //     clicked;
 //   - an unknown instrument id throws, so a typo surfaces instead of quietly
 //     doing nothing.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     PANEL_SLOT,
     PLUGIN_IDS,

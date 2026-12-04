@@ -4,7 +4,7 @@
 // mutates at runtime — and publishes it as two services (`layout.brand`,
 // `layout.regions`) plus one STATUS_SLOT contribution. The shell reads them and
 // renders; that is the whole reason the shell has no feature list.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     BRAND_CHIP,
     LAYOUT_BRAND_SERVICE,

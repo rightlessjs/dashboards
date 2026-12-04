@@ -1,10 +1,10 @@
-# @underload/dashboard
+# @rightless/dashboards
 
 A **headless dashboard framework**: everything is a plugin, and one call assembles the
 dashboard.
 
 ```ts
-import { dashboard } from '@underload/dashboard';
+import { dashboard } from '@rightless/dashboards';
 
 const instance = dashboard({ plugins: [providerPlugin, sessionPlugin, layoutPlugin] });
 ```
@@ -21,7 +21,7 @@ nothing in it forces a product to change.
 ## Install
 
 ```bash
-yarn add @underload/dashboard
+yarn add @rightless/dashboards
 ```
 
 No runtime dependencies. One public entry point, ESM, browser- and Node-safe.
@@ -33,7 +33,7 @@ TS-aware runner (`vite-node`) consumes; there is no `dist/`, no `.mjs`/`.cjs` an
 sync with the source.
 
 ```ts
-import { dashboard, DashboardError } from '@underload/dashboard';
+import { dashboard, DashboardError } from '@rightless/dashboards';
 import type {
     Dashboard,
     DashboardContribution,
@@ -44,7 +44,7 @@ import type {
     DashboardPlugin,
     DashboardPluginAPI,
     DashboardState,
-} from '@underload/dashboard';
+} from '@rightless/dashboards';
 ```
 
 Those are all of it: `dashboard` and `DashboardError` are the only runtime exports, and the rest are
@@ -57,8 +57,8 @@ A three-plugin dashboard: a transport provider, a session/domain plugin, and a l
 that contributes chrome. No rendering happens here — the last block is one possible host.
 
 ```ts
-import { dashboard } from '@underload/dashboard';
-import type { DashboardPlugin } from '@underload/dashboard';
+import { dashboard } from '@rightless/dashboards';
+import type { DashboardPlugin } from '@rightless/dashboards';
 
 // 1. A provider plugin publishes a value anyone may read by id.
 const transportPlugin: DashboardPlugin = {
@@ -351,13 +351,13 @@ try {
 | any other code | `undefined` | `[]` |
 
 The full code table, the phase semantics, the slot/sort rules and the harness-adapter contract are
-in [docs/specification.md](https://github.com/underloadjs/dashboard/blob/main/docs/specification.md)
+in [docs/specification.md](https://github.com/rightlessjs/dashboards/blob/main/docs/specification.md)
 — linked absolutely because `docs/` is not part of the npm tarball, so the published README must
 stay readable on npmjs.com.
 
 ## Example app, Pages, and repo scripts
 
-- **[example/README.md](https://github.com/underloadjs/dashboard/blob/main/example/README.md)** — a
+- **[example/README.md](https://github.com/rightlessjs/dashboards/blob/main/example/README.md)** — a
   separately styled React host that consumes this API through
   `DashboardPlugin`s only (the shell holds no feature list: register a plugin, a panel appears). It is **never
   published** — the package is **source-only**: `files: ["src", …test negations]` ships the editable

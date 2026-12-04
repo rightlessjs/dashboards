@@ -1,5 +1,5 @@
 {
-    "name": "@underload/dashboard",
+    "name": "@rightless/dashboards",
     "version": "1.0.2",
     "description": "Headless plugin-composed dashboard core for the underload service ecosystem",
     "type": "module",
@@ -28,11 +28,11 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/underloadjs/dashboard.git"
+        "url": "git+https://github.com/rightlessjs/dashboards.git"
     },
-    "homepage": "https://github.com/underloadjs/dashboard#readme",
+    "homepage": "https://github.com/rightlessjs/dashboards#readme",
     "bugs": {
-        "url": "https://github.com/underloadjs/dashboard/issues"
+        "url": "https://github.com/rightlessjs/dashboards/issues"
     },
     "publishConfig": {
         "access": "public",

@@ -7,7 +7,7 @@
 // tarball.
 //
 // It consumes the framework exactly the way an external consumer does
-// (`import { dashboard } from '@underload/dashboard'`), resolved from library
+// (`import { dashboard } from '@rightless/dashboards'`), resolved from library
 // SOURCE through the shared alias in ./vite-shared.ts — so the example tracks
 // the in-flight core with no build-and-link dance, the same source-consumed
 // convention packages/underload/bench already relies on.

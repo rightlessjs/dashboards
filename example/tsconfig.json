@@ -5,7 +5,7 @@
     // Deliberately standalone (no `extends`): inheriting ../tsconfig.json would
     // also inherit its `exclude`, which drops the whole example/ directory and
     // every **/*.test.tsx in it. The example is a browser app, so it gets app
-    // settings (DOM libs, JSX) plus the '@underload/dashboard' path alias that
+    // settings (DOM libs, JSX) plus the '@rightless/dashboards' path alias that
     // mirrors the Vite alias in ./vite-shared.ts — without `paths`, tsc would
     // resolve the import through node_modules to an installed copy of `src/*.ts`
     // instead of the sibling source the app actually bundles.
@@ -31,7 +31,7 @@
         // TS 6 deprecates `baseUrl`, and `paths` entries resolve relative to this
         // file without it, so the alias is declared on its own.
         "paths": {
-            "@underload/dashboard": ["../src/dashboard.ts"]
+            "@rightless/dashboards": ["../src/dashboard.ts"]
         }
     },
     "include": ["src/**/*", "*.ts"],

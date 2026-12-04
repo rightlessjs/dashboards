@@ -25,7 +25,7 @@ import {
 } from './contract';
 import { createTestWorkbench } from '../testing/workbench';
 import { DEMO_NOTICE } from '../data/fixtures';
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 
 describe('example composition', () => {
     it('registers exactly the eight capabilities, in setup order', () => {

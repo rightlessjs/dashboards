@@ -14,7 +14,7 @@
 // teardown can both fire for the same handle.
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import type { Dashboard } from '@underload/dashboard';
+import type { Dashboard } from '@rightless/dashboards';
 import { createWorkstation, type WorkstationOptions } from './composition';
 import { WorkstationShell } from './WorkstationShell';
 

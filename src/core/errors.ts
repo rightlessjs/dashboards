@@ -1,4 +1,4 @@
-// Deterministic failure surface for @underload/dashboard.
+// Deterministic failure surface for @rightless/dashboards.
 //
 // Every failure raised by the framework is a DashboardError carrying a stable
 // `code`, so hosts (and the future harness adapter) branch on machine-readable

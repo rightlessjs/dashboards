@@ -6,7 +6,7 @@
 // a DOM plus the React JSX transform, the library core deliberately has neither.
 //
 // `root` is pinned to example/ so the include glob stays short and the suite can
-// never reach the library's src/** tests by accident. The '@underload/dashboard'
+// never reach the library's src/** tests by accident. The '@rightless/dashboards'
 // alias comes from ./vite-shared so dev, build, and test resolve one module.
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';

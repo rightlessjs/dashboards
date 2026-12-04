@@ -1,4 +1,4 @@
-// Public type surface for @underload/dashboard — the whole `types` layer.
+// Public type surface for @rightless/dashboards — the whole `types` layer.
 //
 // The framework is headless: nothing here mentions DOM, React, CSS or any
 // harness wire shape. A host (a React app, a vanilla UI, the future harness

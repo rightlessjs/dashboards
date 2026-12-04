@@ -3,7 +3,7 @@
 // The simplest capability in the example (add / remove / clear) and the one
 // that proves the contract is enough on its own: a state record, three commands,
 // one panel — no other plugin needs to know it exists.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     PANEL_SLOT,
     PLUGIN_IDS,

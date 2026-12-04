@@ -4,7 +4,7 @@
 // eight plugins) and only swaps the transport's timer seam for a manual clock.
 // That is the whole determinism story for this suite: nothing polls, nothing
 // waits, and every streamed chunk boundary is a value the test chose.
-import type { Dashboard } from '@underload/dashboard';
+import type { Dashboard } from '@rightless/dashboards';
 import { createWorkstation, type WorkstationOptions } from '../app/composition';
 import { createManualClock, type ManualClock } from '../support/clock';
 

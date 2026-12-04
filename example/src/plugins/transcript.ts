@@ -12,7 +12,7 @@
 //
 // Both are runtime listeners registered during setup, matching the core rule
 // that registration happens at setup while events fire later.
-import type { DashboardPlugin } from '@underload/dashboard';
+import type { DashboardPlugin } from '@rightless/dashboards';
 import {
     PANEL_SLOT,
     PLUGIN_IDS,
